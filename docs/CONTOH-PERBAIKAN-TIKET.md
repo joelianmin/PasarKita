@@ -22,7 +22,7 @@ repo kelompok: rencana sesi, diagnosis tiket **#4821**, mengambil pembaruan temp
 
 Urutan waktu lengkap semua pemangku kepentingan (anggota kelompok, pelapor, Product, CDN, Platform), dari dokumen
 konteks sampai sesudah penutupan: [`KRONOLOGI.md`](https://github.com/joelianmin/PasarKitaGood/blob/main/KRONOLOGI.md).
-Tindakan dan angkanya nyata; pikiran tokoh tiket dan paket konteks adalah fiksi yang masuk akal dan ditandai *(fiktif)*.
+Tindakan dan angkanya nyata; pikiran tokoh tiket dan paket konteks adalah ilustrasi yang masuk akal dan ditandai *(ilustrasi)*.
 
 ---
 
