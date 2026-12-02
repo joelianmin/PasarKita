@@ -13,7 +13,7 @@ Tiket minggu ini berbeda dari 20–26 Nov. Sebagian besar gejalanya bukan "lamba
 3. **Triage.** Klasifikasi setiap sinyal di tiket: gejala utama, akibat, kebetulan waktu, noise, dugaan keliru, atau solusi titipan.
 4. **Reproduksi.** Siapkan lab dengan `task lab LAB=<folder lab>`, ukur dengan `task reproduce LAB=<folder lab>` (contoh: `LAB=pk-301`, huruf kecil), dan tulis cara mereproduksi masalahnya yang bisa diulang orang lain: skrip k6, SQL, atau curl. Gangguan layanan luar dinyalakan dengan `task chaos SCENARIO=<nama>` dan dimatikan dengan `task chaos:selesai`.
 5. **Diagnosis dan perbaikan.** Temukan akar masalah, bandingkan minimal dua alternatif, lalu buka PR. Untuk bug kebenaran data, tulis test yang **gagal pada kode lama** sebelum mengubah kode.
-6. **Penutupan.** Setelah PR mendapat dua persetujuan (aturan peninjau di bawah), jalankan `task evidence LAB=<folder lab>` dan tutup tiket dengan komentar penutupan.
+6. **Penutupan.** Setelah PR mendapat dua persetujuan (aturan peninjau di bawah), jalankan `task evidence LAB=<folder lab>` dari commit yang akan digabungkan, tulis komentar penutupan, dan pasang label `selesai`. Lalu pemilik PR sendiri yang menggabungkan (merge) PR ke `main`; Issue tertutup otomatis lewat `Closes #<nomor>`. Bila kode berubah sesudah persetujuan, minta peninjau melihat ulang sebelum merge.
 
 Target waktu dihitung relatif terhadap patokan yang kamu ukur sendiri di komputer yang sama sebelum mengubah kode, kecuali disebutkan lain. Tidak ada sesi tanya jawab bisnis: semua batasan ada di paket konteks, dan kamu yang harus menemukannya. Batasan yang terlewat akan ditemukan dua peninjau PR dan pengajar saat membaca komentar penutupanmu, jadi catat tiap batasan beserta sumbernya di daftar asumsi.
 

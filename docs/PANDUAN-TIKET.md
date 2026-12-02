@@ -27,7 +27,9 @@ Bila GitHub CLI (`gh`) terpasang dan sudah login, satu perintah per label cukup:
    yang mengerjakan, dan penulisnya sebaiknya bergantian.
 5. Pastikan label `tiket` terpasang (templat sudah memasangnya).
 6. Kerjakan di cabang sendiri, lalu buka PR dengan `Closes #<nomor>` di deskripsinya. Issue
-   tertutup lewat PR, bukan ditutup manual.
+   tertutup lewat PR, bukan ditutup manual. Setelah dua persetujuan, pemilik PR sendiri yang
+   menggabungkan (merge) ke `main`, dan Issue tertutup otomatis saat itu. Pemilik tidak boleh
+   menyetujui PR-nya sendiri, tetapi boleh menggabungkannya.
 7. Beri **komentar progres** di Issue saat ada temuan atau hambatan, dengan waktu dalam WIB.
    Kalau macet, buat Issue terpisah dari templat **Macet / ada error**.
 
